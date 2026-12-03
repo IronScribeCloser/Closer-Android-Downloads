@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "applicationId": "com.ironscribecloser.closer.demo",
-  "lastAllocatedVersionCode": 1060,
+  "lastAllocatedVersionCode": 1061,
   "allocations": [
     {
       "versionCode": 1054,
@@ -38,6 +38,12 @@
       "commit": "ae5b832a2b859abd1ada4b4f3b995b7d17d0a93e",
       "mode": "play",
       "reservedAt": "2026-12-03T22:33:03.286Z"
+    },
+    {
+      "versionCode": 1061,
+      "commit": "6b08f413aa496a518c297ff2cedce9c3fb1c3fe0",
+      "mode": "play",
+      "reservedAt": "2026-12-03T22:41:24.413Z"
     }
   ]
 }
