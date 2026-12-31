@@ -119,9 +119,17 @@
     },
     {
       "versionCode": 1074,
-      "commit": "6edd40b9aab3ecfd97a25ca03977411e2e0147c8",
+      "commit": "41d29cba27a7a6913f49f98d27f085e1f9ce2b77",
       "mode": "play",
-      "reservedAt": "2026-12-31T03:41:34.315Z"
+      "reservedAt": "2026-12-31T06:57:46.081Z",
+      "previousBuilds": [
+        {
+          "commit": "6edd40b9aab3ecfd97a25ca03977411e2e0147c8",
+          "reservedAt": "2026-12-31T03:41:34.315Z",
+          "reason": "Owner-confirmed not uploaded; replaced to restore Profile Log Out"
+        }
+      ],
+      "ownerConfirmedNotUploaded": true
     }
   ]
 }
