@@ -139,9 +139,18 @@
     },
     {
       "versionCode": 1076,
-      "commit": "0b867260a8282db05bd629cd2e582e9486cada85",
+      "commit": "875c66e5364deda9426e82591f6ea41e2fc9c264",
       "mode": "ios",
-      "reservedAt": "2027-01-01T04:32:27.734Z"
+      "reservedAt": "2027-01-01T04:32:27.734Z",
+      "previousBuilds": [
+        {
+          "commit": "0b867260a8282db05bd629cd2e582e9486cada85",
+          "reservedAt": "2027-01-01T04:32:27.734Z",
+          "run": 53088846213,
+          "reason": "Canceled before any Simulator/archive steps. No binary produced; corrected visibility-error message."
+        }
+      ],
+      "reservationUpdatedAt": "2027-01-01T04:51:56.442Z"
     }
   ]
 }
